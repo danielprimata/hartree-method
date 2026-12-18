@@ -1,0 +1,28 @@
+Iteração 001/500 | erro = 2.654e+01 meV | tolerância = 1.0e-05 | início
+Iteração 010/500 | erro = 3.597e+00 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 020/500 | erro = 6.109e-01 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 030/500 | erro = 1.378e-01 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 040/500 | erro = 3.459e-02 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 050/500 | erro = 8.934e-03 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 060/500 | erro = 2.324e-03 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 070/500 | erro = 6.055e-04 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 080/500 | erro = 1.579e-04 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 090/500 | erro = 4.116e-05 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 100/500 | erro = 1.073e-05 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 101/500 | erro = 9.380e-06 meV | tolerância = 1.0e-05 | diminuindo
+STATUS: CONVERGIU em 101 iteração(ões), com erro 9.380e-06 meV < tolerância 1.0e-05 meV
+Iteracoes: 101
+Erro final: 9.380e-06
+Norma da partícula 1: 1.0000000000
+Norma da partícula 2: 1.0000000000
+Centro medio da partícula 1: (0.0000, -0.0000)
+Centro medio da partícula 2: (0.0000, -0.0000)
+Distancia entre centros medios: 0.000000
+Energia orbital 1: -5.98046479
+Energia orbital 2: -6.61793580
+Energia coulombiana J: -8.39588244
+Energia total: -4.20251815
+C:\Users\danie\AppData\Local\Temp\ipykernel_13092\2002206258.py:433: UserWarning: Attempting to set identical low and high zlims makes transformation singular; automatically expanding.
+  ax.set_zlim(zmin - folga, zmax + folga)
+C:\Users\danie\AppData\Local\Temp\ipykernel_13092\2002206258.py:433: UserWarning: Attempting to set identical low and high zlims makes transformation singular; automatically expanding.
+  ax.set_zlim(zmin - folga, zmax + folga)

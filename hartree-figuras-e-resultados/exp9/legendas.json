@@ -1,0 +1,84 @@
+[
+  {
+    "arquivo": "3d_01.png",
+    "titulo_geral": "Interação elétron–buraco — Elétron",
+    "titulos_dos_paineis": [
+      "Densidade de Elétron $|\\psi(x,y)|^2$",
+      "Potencial externo — Elétron",
+      "Potencial de Hartree — Elétron",
+      "Potencial efetivo — Elétron"
+    ]
+  },
+  {
+    "arquivo": "3d_02.png",
+    "titulo_geral": "Interação elétron–buraco — Buraco",
+    "titulos_dos_paineis": [
+      "Densidade de Buraco $|\\psi(x,y)|^2$",
+      "Potencial externo — Buraco",
+      "Potencial de Hartree — Buraco",
+      "Potencial efetivo — Buraco"
+    ]
+  },
+  {
+    "arquivo": "3d_03.png",
+    "titulo_geral": "Interação elétron–buraco",
+    "titulos_dos_paineis": [
+      "Soma das funções de onda $\\psi_1+\\psi_2$",
+      "Diferença das funções de onda $\\psi_1-\\psi_2$"
+    ]
+  },
+  {
+    "arquivo": "3d_04.png",
+    "titulo_geral": "Interação elétron–buraco",
+    "titulos_dos_paineis": [
+      "Soma dos potenciais efetivos $V_1+V_2$",
+      "Diferença dos potenciais efetivos $V_1-V_2$"
+    ]
+  },
+  {
+    "arquivo": "2d_densidades.png",
+    "titulo_geral": "Interação elétron–buraco — densidades de probabilidade",
+    "titulos_dos_paineis": [
+      "Densidade de Elétron",
+      "Densidade de Buraco",
+      "Densidade total $|\\psi_1|^2+|\\psi_2|^2$",
+      "Diferença $|\\psi_1|^2-|\\psi_2|^2$"
+    ]
+  },
+  {
+    "arquivo": "2d_potenciais.png",
+    "titulo_geral": "Interação elétron–buraco — potenciais externos e efetivos",
+    "titulos_dos_paineis": [
+      "Potencial externo — Elétron",
+      "Potencial externo — Buraco",
+      "Potencial de Hartree — Elétron",
+      "Potencial de Hartree — Buraco",
+      "Potencial efetivo — Elétron",
+      "Potencial efetivo — Buraco",
+      "Diferença $V_{\\mathrm{ext},1}-V_{\\mathrm{ext},2}$",
+      "Diferença $V_{\\mathrm{ef},1}-V_{\\mathrm{ef},2}$"
+    ]
+  },
+  {
+    "arquivo": "2d_cortes.png",
+    "titulo_geral": "Interação elétron–buraco — cortes em y = 0 nm",
+    "titulos_dos_paineis": [
+      "Densidades de probabilidade",
+      "Potenciais externos e efetivos"
+    ]
+  },
+  {
+    "arquivo": "2d_energia.png",
+    "titulo_geral": "",
+    "titulos_dos_paineis": [
+      "Interação elétron–buraco — componentes da energia de Hartree"
+    ]
+  },
+  {
+    "arquivo": "2d_convergencia.png",
+    "titulo_geral": "",
+    "titulos_dos_paineis": [
+      "Interação elétron–buraco — CONVERGIU"
+    ]
+  }
+]

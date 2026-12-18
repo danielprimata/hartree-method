@@ -1,0 +1,18 @@
+Iteração 001/500 | erro = 4.293e+01 meV | tolerância = 1.0e-05 | início
+Iteração 010/500 | erro = 1.524e+00 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 020/500 | erro = 4.381e-02 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 030/500 | erro = 1.466e-03 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 040/500 | erro = 5.995e-05 meV | tolerância = 1.0e-05 | diminuindo
+Iteração 047/500 | erro = 9.857e-06 meV | tolerância = 1.0e-05 | diminuindo
+STATUS: CONVERGIU em 47 iteração(ões), com erro 9.857e-06 meV < tolerância 1.0e-05 meV
+Iteracoes: 47
+Erro final: 9.857e-06
+Norma da partícula 1: 1.0000000000
+Norma da partícula 2: 1.0000000000
+Centro medio da partícula 1: (0.0000, 5.3295)
+Centro medio da partícula 2: (-0.0000, -5.3295)
+Distancia entre centros medios: 10.658962
+Energia orbital 1: 4.60170683
+Energia orbital 2: 4.60170683
+Energia coulombiana J: 2.38019913
+Energia total: 6.82321452
