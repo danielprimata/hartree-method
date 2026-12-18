@@ -37,7 +37,3 @@
   <img width="48%" alt="Chutes iniciais em configuração diagonal" src="https://github.com/user-attachments/assets/7cbd9e4d-e42c-4d06-be92-39fc4570d421" />
   <img width="48%" alt="Chutes iniciais coincidentes na origem" src="https://github.com/user-attachments/assets/06ed7c11-57fa-4938-b56f-6129b7d25ad0" />
 </p>
-
----
-
-<sub>Implementação numérica por diferenças finitas, Hamiltonianos esparsos e convolução via FFT. Os resultados estão sujeitos às limitações da aproximação de Hartree, que não inclui troca nem correlação explícita.</sub>
