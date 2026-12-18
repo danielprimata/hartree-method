@@ -1,0 +1,84 @@
+[
+  {
+    "arquivo": "3d_01.png",
+    "titulo_geral": "Interação elétron–elétron — Elétron 1",
+    "titulos_dos_paineis": [
+      "Densidade de Elétron 1 $|\\psi(x,y)|^2$",
+      "Potencial externo — Elétron 1",
+      "Potencial de Hartree — Elétron 1",
+      "Potencial efetivo — Elétron 1"
+    ]
+  },
+  {
+    "arquivo": "3d_02.png",
+    "titulo_geral": "Interação elétron–elétron — Elétron 2",
+    "titulos_dos_paineis": [
+      "Densidade de Elétron 2 $|\\psi(x,y)|^2$",
+      "Potencial externo — Elétron 2",
+      "Potencial de Hartree — Elétron 2",
+      "Potencial efetivo — Elétron 2"
+    ]
+  },
+  {
+    "arquivo": "3d_03.png",
+    "titulo_geral": "Interação elétron–elétron",
+    "titulos_dos_paineis": [
+      "Soma das funções de onda $\\psi_1+\\psi_2$",
+      "Diferença das funções de onda $\\psi_1-\\psi_2$"
+    ]
+  },
+  {
+    "arquivo": "3d_04.png",
+    "titulo_geral": "Interação elétron–elétron",
+    "titulos_dos_paineis": [
+      "Soma dos potenciais efetivos $V_1+V_2$",
+      "Diferença dos potenciais efetivos $V_1-V_2$"
+    ]
+  },
+  {
+    "arquivo": "2d_densidades.png",
+    "titulo_geral": "Interação elétron–elétron — densidades de probabilidade",
+    "titulos_dos_paineis": [
+      "Densidade de Elétron 1",
+      "Densidade de Elétron 2",
+      "Densidade total $|\\psi_1|^2+|\\psi_2|^2$",
+      "Diferença $|\\psi_1|^2-|\\psi_2|^2$"
+    ]
+  },
+  {
+    "arquivo": "2d_potenciais.png",
+    "titulo_geral": "Interação elétron–elétron — potenciais externos e efetivos",
+    "titulos_dos_paineis": [
+      "Potencial externo — Elétron 1",
+      "Potencial externo — Elétron 2",
+      "Potencial de Hartree — Elétron 1",
+      "Potencial de Hartree — Elétron 2",
+      "Potencial efetivo — Elétron 1",
+      "Potencial efetivo — Elétron 2",
+      "Diferença $V_{\\mathrm{ext},1}-V_{\\mathrm{ext},2}$",
+      "Diferença $V_{\\mathrm{ef},1}-V_{\\mathrm{ef},2}$"
+    ]
+  },
+  {
+    "arquivo": "2d_cortes.png",
+    "titulo_geral": "Interação elétron–elétron — cortes em y = 0 nm",
+    "titulos_dos_paineis": [
+      "Densidades de probabilidade",
+      "Potenciais externos e efetivos"
+    ]
+  },
+  {
+    "arquivo": "2d_energia.png",
+    "titulo_geral": "",
+    "titulos_dos_paineis": [
+      "Interação elétron–elétron — componentes da energia de Hartree"
+    ]
+  },
+  {
+    "arquivo": "2d_convergencia.png",
+    "titulo_geral": "",
+    "titulos_dos_paineis": [
+      "Interação elétron–elétron — CONVERGIU"
+    ]
+  }
+]

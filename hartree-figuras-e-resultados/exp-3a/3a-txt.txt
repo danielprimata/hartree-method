@@ -1,0 +1,12 @@
+Convergiu: True
+Iteracoes: 1
+Erro final: 0.000e+00
+Norma da partícula 1: 1.0000000000
+Norma da partícula 2: 1.0000000000
+Centro medio da partícula 1: (-0.0000, -0.0000)
+Centro medio da partícula 2: (-0.0000, -0.0000)
+Distancia entre centros medios: 0.000000
+Energia orbital 1: 3.29459376
+Energia orbital 2: 3.29074806
+Energia coulombiana J: 0.00000000
+Energia total: 6.58534181
